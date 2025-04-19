@@ -28,7 +28,7 @@ So, today we will look at how you can use the new skin format (full 2nd layer, 6
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
 | 1) The skin looks like this: ![2025-04-19_16 32 58](https://github.com/user-attachments/assets/ace3ebb0-e27f-4daf-8955-f63ec93c82f1)                | Click "Convert vanilla parts" in model editor                                                                           |
 | 2) The skin looks like this (no 2nd layer): ![2025-04-19_16 33 21](https://github.com/user-attachments/assets/73e6b2c2-6890-4df1-a2f6-19b557f2aaff) | Click "Add 2nd Layer" in model editor                                                                                   |
-| 3) The skin looks like this: ![2025-04-19_16 35 38](https://github.com/user-attachments/assets/583612a1-d2df-444d-979a-ac1fc7aadabb)                | In this case, your skin has the old 64x32 format, this can be solved by converting it to the new (64x64) format (below) |
+| 3) The skin looks like this: ![2025-04-19_16 35 38](https://github.com/user-attachments/assets/583612a1-d2df-444d-979a-ac1fc7aadabb)                | In this case, your skin has the old 64x32 format, this can be solved [by converting it to the new (64x64) format](https://github.com/kotmatross28729/OfflineAuth/wiki/Guide:-New-skin-format-with-CPM#convert-64x32-to-64x64) |
 
 ---
 
